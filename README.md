@@ -4,7 +4,17 @@ Snooker, written by T. Bell for Visions in 1983, on the ZX Spectrum Next. It is 
 
 It plays your own copy of the original. The texts, the places of the balls, the keys and the tunes come from that file, and the game does nothing without it.
 
-<img src="docs/screenshots/title.png" width="320" height="256" alt="The loading screen: a cue points at the white ball, with the reds under the lamp"> <img src="docs/screenshots/aim.png" width="320" height="256" alt="The cue is drawn back and the power grows"> <img src="docs/screenshots/break.png" width="320" height="256" alt="The reds roll apart after a hard shot">
+<img src="docs/screenshots/title.png" width="320" height="256" alt="The loading screen: a cue points at the white ball, with the reds under the lamp"> <img src="docs/screenshots/break.png" width="320" height="256" alt="The reds roll apart after a hard shot"> <img src="docs/screenshots/aim.png" width="320" height="256" alt="The cue is drawn back and the power grows">
+
+## Get the game
+
+The game is on SPUN, the Next's package manager: [Snooker Enhancer](https://spun.nextbestnetwork.com/catalogue/z7we12). On a Next with SPUN:
+
+```
+.spun get z7we12
+```
+
+Or download the [zip](https://spun.nextbestnetwork.com/catalogue/z7we12/download) and copy its files to a folder on the SD card. The game's page is [www.stalepixels.com/dev/spooge/snooker](https://www.stalepixels.com/dev/spooge/snooker/).
 
 ## What you need
 
