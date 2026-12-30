@@ -1,0 +1,22 @@
+# The splash at the start runs to its end by itself, and then the loading screen comes.
+put $SN_NEX /sn/Snooker.nex
+put $SN_TAPE /sn/TAPE.TZX
+autostart CD "/sn"
+autostart MOVE "TAPE.TZX" TO "Snooker (Currys).tzx"
+autostart .nexload Snooker.nex
+no-network
+mame -nothrottle
+map $SN_MAP
+steps
+limit 40
+# now, at the start of bank 22, counts 1/300 s. NextZXOS has sprites on too, so first off
+wait nextreg 15 00 01
+wait nextreg 15 01 01
+wait word 22:0x0000 <= 200
+wait word 22:0x0000 >= 780
+snap splash
+wait nextreg 15 00 01
+# the loading screen is on Layer 2, with its colours
+wait nextreg 69 80 80
+wait var _program_runs A5
+snap loading

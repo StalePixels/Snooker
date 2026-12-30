@@ -1,0 +1,26 @@
+20 press _
+26 release
+80 until scene_now 1
+90 press S
+96 release
+98 until doing 1
+100 press 0
+104 release
+106 until doing 3
+108 poke aim_x 0 AB
+108 poke aim_y 0 31
+108 poke balls 0 5A28
+110 time
+310 time
+312 press 0
+314 until power 184
+316 show frames_late 2
+316 release
+318 until doing 5
+320 show frames_late 2
+320 time
+330 snap break
+470 show frames_late 2
+480 until doing 0
+481 time
+481 end

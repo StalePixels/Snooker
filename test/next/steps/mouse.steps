@@ -1,0 +1,67 @@
+20 press _
+26 release
+80 until scene_now 1
+81 show options 1
+82 press 1
+86 release
+90 press 2
+94 release
+98 press 3
+102 release
+106 show options 1
+110 snap options
+112 press 1
+116 release
+130 mouse 0 0 0
+134 mouse 0 0 2
+140 mouse 0 0 0
+142 until doing 1
+144 show aim_x 2
+145 mouse -10 6 0
+148 show aim_x 2
+150 mouse 60 0 0
+153 show aim_x 2
+154 mouse -24 0 0
+155 mouse 0 0 2
+158 mouse 0 0 0
+160 until doing 3
+162 show aim_x 2
+163 mouse 40 20 0
+166 show aim_x 2
+168 mouse -70 0 0
+170 mouse -70 0 0
+172 mouse -70 0 0
+174 mouse -70 0 0
+176 show aim_x 2
+178 mouse 70 -10 0
+180 mouse 70 0 0
+182 mouse 70 0 0
+184 mouse 0 0 2
+186 until doing 4
+188 until power 40
+189 mouse 8 0 2
+190 mouse 8 0 2
+200 until power 60
+201 show spin_x 2
+202 mouse 0 0 0
+204 until doing 5
+206 show power 1
+208 until doing 3
+210 show scores 2
+210 show who 1
+212 snap one_player
+214 press 1
+218 release
+220 until doing 8
+222 snap delete
+224 press 0
+228 release
+230 until doing 8
+232 press A
+236 release
+240 until doing 8
+242 press 0
+246 release
+250 until doing 8
+252 show balls 198
+254 end

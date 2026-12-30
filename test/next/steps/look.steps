@@ -1,0 +1,25 @@
+20 snap loading
+30 press _
+36 release
+80 until scene_now 1
+80 snap menu
+90 press S
+96 release
+98 until scene_now 2
+100 until show_cross 1
+110 snap place
+112 press 0
+118 release
+125 until show_cross 1
+130 snap aim
+132 press 0
+200 snap power
+205 release
+215 snap hit
+240 snap roll
+300 snap roll2
+400 until show_cross 1
+410 show balls 198
+410 show frames_late 2
+410 snap after
+412 end

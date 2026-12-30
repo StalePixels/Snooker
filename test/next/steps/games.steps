@@ -1,0 +1,7 @@
+20 press _
+26 release
+80 until scene_now 1
+90 press S
+96 release
+98 until scene_now 2
+99 bot player.lua

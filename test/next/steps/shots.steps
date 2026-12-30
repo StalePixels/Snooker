@@ -1,0 +1,25 @@
+20 snap title
+30 press _
+36 release
+80 until scene_now 1
+90 press S
+96 release
+98 until doing 1
+100 press 0
+104 release
+106 until doing 3
+108 poke aim_x 0 C8
+108 poke aim_y 0 27
+108 poke balls 0 3227
+112 press 0
+114 until power 150
+115 snap cue
+116 release
+118 until doing 5
+134 snap a
+140 snap b
+148 snap c
+160 snap d
+180 snap e
+190 until doing 5
+191 end

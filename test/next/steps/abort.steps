@@ -1,0 +1,31 @@
+20 press _
+26 release
+80 until scene_now 1
+90 press S
+96 release
+98 until doing 1
+100 press 0
+104 release
+106 until doing 3
+108 press 3
+112 release
+120 until doing 3
+122 press 2
+126 release
+128 until doing 6
+130 snap ask
+132 press N
+136 release
+140 until doing 3
+142 press 2
+146 release
+148 until doing 6
+150 press Y
+154 release
+158 until doing 7
+160 snap over
+162 press 0
+166 release
+170 until scene_now 1
+172 show options 1
+174 end
